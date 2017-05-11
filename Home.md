@@ -54,3 +54,22 @@ otherwise `{
     "error": True,
     "description" : "Error Message"
 }`
+
+
+# **Update any Image**
+* **URL :** https://imagicaa.herokuapp.com/api/
+* **Request Type :** PATCH
+* **Parameter Type :** Json(application/json)
+* **Parameter :** `{
+    "accessKey": "accessKey",
+    "iname": full name of image with it's extension that is to be updated,
+    "updateAttr": any attribute like ("location","iname","icode"),
+    "updateVal": value to be updated,
+}`
+* **Response :** If image got successfully updated`{
+    "error": False,
+}`
+otherwise `{
+    "error": True,
+    "description" : "Error Message"
+}`
