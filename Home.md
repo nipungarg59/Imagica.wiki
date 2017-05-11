@@ -8,7 +8,8 @@ Welcome to the Imagica wiki!
     "error": False,
     "accessKey": "accessKey"
 }` 
-If error comes the erreor key will be true and another key will be there "description", describing the errors.
+<br/>
+If error comes, the error key will be `TRUE` and another key will be there `description`, describing the errors.
 
 # **Get Detail of Single Image**
 * **URL :**  https://imagicaa.herokuapp.com/api/?key=accessKey&type=detail&iname=image_name
@@ -21,7 +22,8 @@ If error comes the erreor key will be true and another key will be there "descri
     "partial-url" : to be directly used by client with same origin,
     "http-url": Can be used used by any one to get the access of image
 }`
-If error comes the erreor key will be true and another key will be there "description", describing the errors.
+<br/>
+If error comes, the error key will be `TRUE` and another key will be there `description`, describing the errors.
 
 # **Get Detail of Multiple Images**
 * **URL :** https://imagicaa.herokuapp.com/api/?key=accessKey&type=list
@@ -32,4 +34,5 @@ If error comes the erreor key will be true and another key will be there "descri
     "count": total no. of images,
     "images": [dictionaries that contain details of image ]
 }`
-If error comes the erreor key will be true and another key will be there "description", describing the errors.
+<br/>
+If error comes, the error key will be `TRUE` and another key will be there `description`, describing the errors.
