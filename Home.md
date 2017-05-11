@@ -82,7 +82,7 @@ otherwise `{
     "accessKey": "accessKey",
     "iname": full name of image with it's extension that is to be updated
 }`
-* **Response :** If image got successfully updated`{
+* **Response :** If image got successfully deleted`{
     "error": False,
 }`
 otherwise `{
