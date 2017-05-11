@@ -10,10 +10,20 @@ Welcome to the Imagica wiki!
 }` If error comes the erreor key will be true and another key will be there "description", describing the errors.
 
 # **Get Detail of Single Image**
-* **URL :**  https://imagicaa.herokuapp.com/api/
+* **URL :**  https://imagicaa.herokuapp.com/api/?key=accessKey&type=detail&iname=image_name
 * **Request Type :** GET
-* ## USAGE 1
+* **Response :** `{
+    "error": False,
+    "accessKey": "accessKey",
+    "name": name of the image,
+    "location": where the photo was taken as per details,
+    "partial-url" : to be directly used by client with same origin,
+    "http-url": Can be used used by any one to get the access of image
+}`
+
+# **Get Detail of Multiple Images**
 * **URL :** https://imagicaa.herokuapp.com/api/?key=accessKey&type=list
+* **Request Type :** GET
 * **Response :** `{
     "error": False,
     "accessKey": "accessKey",
