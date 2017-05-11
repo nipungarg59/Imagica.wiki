@@ -36,3 +36,21 @@ If error comes, the error key will be `TRUE` and another key will be there `desc
 }`
 <br/>
 If error comes, the error key will be `TRUE` and another key will be there `description`, describing the errors.
+
+# **Post A New Image**
+* **URL :** https://imagicaa.herokuapp.com/api/
+* **Request Type :** POST
+* **Parameter Type :** Json(application/json)
+* **Parameter :** `{
+    "accessKey": "accessKey",
+    "iname": full name of image with it's extension,
+    "icode": base64:string of image,
+    "location": location of image where it was taken,
+}`
+* **Response :** If image got successfully posted`{
+    "error": False,
+}`
+otherwise `{
+    "error": True,
+    "description" : "Error Message"
+}`
