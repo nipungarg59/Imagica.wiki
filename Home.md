@@ -73,3 +73,19 @@ otherwise `{
     "error": True,
     "description" : "Error Message"
 }`
+
+# **Delete any Image**
+* **URL :** https://imagicaa.herokuapp.com/api/
+* **Request Type :** DELETE
+* **Parameter Type :** Json(application/json)
+* **Parameter :** `{
+    "accessKey": "accessKey",
+    "iname": full name of image with it's extension that is to be updated
+}`
+* **Response :** If image got successfully updated`{
+    "error": False,
+}`
+otherwise `{
+    "error": True,
+    "description" : "Error Message"
+}`
